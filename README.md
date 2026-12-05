@@ -2,7 +2,7 @@
 
 Can a player's IPL auction price be predicted from his on-field performance, and which signings look over- or undervalued? This project combines auction, player-performance and match data for the 2018–2025 seasons and fits ridge regression models to find out.
 
-> MSc Data Analytics dissertation project, Queen Mary University of London. *(Edit this line to match what your university allows you to say.)*
+> MSc Data Analytics dissertation project, Queen Mary University of London, 2025/26.
 
 ## What the project does
 
@@ -56,7 +56,7 @@ Eight public Kaggle datasets are used. The raw CSV files are not included in thi
 | IPL 2025 | 2025 | Vinayak S |
 | IPL Year-Wise Dataset 08–26 | 2018–2025 | Yusuf Murtaza |
 
-*(Add the Kaggle link for each dataset in the table.)*
+Links: [Auction 2013–2022](LINK) · [Auction 2023](LINK) · [Auction 2024](LINK) · [Auction 2025](LINK) · [Performance 2018–2022](LINK) · [Performance 2023–2024](LINK) · [Performance 2025](LINK) · [Matches](LINK)
 
 Model 1B uses the 168 batter-season records (125 players) and 119 bowler-season records (88 players) where the player had been auctioned before.
 
@@ -67,4 +67,4 @@ Python 3, numpy, pandas, matplotlib, seaborn, scipy, openpyxl (for the Excel app
 ## Notes
 
 - The ridge regression is implemented directly with NumPy (normal equation), without scikit-learn, in the Model 1B notebook.
-- Author: *(your name)*, *(link to LinkedIn)*
+- Author: Soorya Raman, [LinkedIn](https://www.linkedin.com/in/soorya280802)
